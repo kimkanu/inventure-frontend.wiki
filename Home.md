@@ -1,7 +1,7 @@
 
 * Directory Structure
 * Coding Practice
-    + JS variable naming (camelCase)
+    + [Naming variables](https://github.com/utophii/inventure-frontend/wiki/Naming-Variables)
     + Keep immutability
     + Name variables in a descriptive way
     + Declarative code
